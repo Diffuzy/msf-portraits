@@ -1,0 +1,597 @@
+[
+  {
+    "name": "Beta Ray Bill",
+    "uk": "Бета Рей Білл",
+    "file": "beta-ray-bill.png"
+  },
+  {
+    "name": "Black Bolt",
+    "uk": "Чорний Грім",
+    "file": "black-bolt.png"
+  },
+  {
+    "name": "Blob",
+    "uk": "Блоб",
+    "file": "blob.png"
+  },
+  {
+    "name": "Cable",
+    "uk": "Кейбл",
+    "file": "cable.png"
+  },
+  {
+    "name": "Captain America",
+    "uk": "Капітан Америка",
+    "file": "captain-america.png"
+  },
+  {
+    "name": "Captain Britain",
+    "uk": "Капітан Британія",
+    "file": "captain-britain.png"
+  },
+  {
+    "name": "Daimon Hellstrom",
+    "uk": "Деймон Геллстром",
+    "file": "daimon-hellstrom.png"
+  },
+  {
+    "name": "Darkstar",
+    "uk": "Темна Зірка",
+    "file": "darkstar.png"
+  },
+  {
+    "name": "Deadpool",
+    "uk": "Дедпул",
+    "file": "deadpool.png"
+  },
+  {
+    "name": "Ebony Maw",
+    "uk": "Ебоні Мо",
+    "file": "ebony-maw.png"
+  },
+  {
+    "name": "Elsa Bloodstone",
+    "uk": "Ельза Бладстоун",
+    "file": "elsa-bloodstone.png"
+  },
+  {
+    "name": "Emma Frost",
+    "uk": "Емма Фрост",
+    "file": "emma-frost.png"
+  },
+  {
+    "name": "Executioner",
+    "uk": "Кат",
+    "file": "executioner.png"
+  },
+  {
+    "name": "Franklin Richards",
+    "uk": "Франклін Річардс",
+    "file": "franklin-richards.png"
+  },
+  {
+    "name": "Gilgamesh",
+    "uk": "Гільгамеш",
+    "file": "gilgamesh.png"
+  },
+  {
+    "name": "Green Goblin (Classic)",
+    "uk": "Зелений Гоблін (Класичний)",
+    "file": "green-goblin-classic.png"
+  },
+  {
+    "name": "Gwenpool",
+    "uk": "Ґвенпул",
+    "file": "gwenpool.png"
+  },
+  {
+    "name": "Hank Pym",
+    "uk": "Генк Пім",
+    "file": "hank-pym.png"
+  },
+  {
+    "name": "Hellcat",
+    "uk": "Пекельна Кішка",
+    "file": "hellcat.png"
+  },
+  {
+    "name": "High Evolutionary",
+    "uk": "Вищий Еволюціонер",
+    "file": "high-evolutionary.png"
+  },
+  {
+    "name": "Hobgoblin",
+    "uk": "Гобґоблін",
+    "file": "hobgoblin.png"
+  },
+  {
+    "name": "Human Torch",
+    "uk": "Людина-Смолоскип",
+    "file": "human-torch.png"
+  },
+  {
+    "name": "Ikaris",
+    "uk": "Ікаріс",
+    "file": "ikaris.png"
+  },
+  {
+    "name": "Invisible Woman (MCU)",
+    "uk": "Невидима Жінка (MCU)",
+    "file": "invisible-woman-mcu.png"
+  },
+  {
+    "name": "Iron Fist (WWII)",
+    "uk": "Залізний Кулак (Друга світова)",
+    "file": "iron-fist-wwii.png"
+  },
+  {
+    "name": "Jeff the Land Shark",
+    "uk": "Джефф — сухопутна акула",
+    "file": "jeff-the-land-shark.png"
+  },
+  {
+    "name": "Kang",
+    "uk": "Канг",
+    "file": "kang.png"
+  },
+  {
+    "name": "Kingo",
+    "uk": "Кінґо",
+    "file": "kingo.png"
+  },
+  {
+    "name": "Knull",
+    "uk": "Кналл",
+    "file": "knull.png"
+  },
+  {
+    "name": "Lady Bullseye",
+    "uk": "Леді Мішень",
+    "file": "lady-bullseye.png"
+  },
+  {
+    "name": "Living Mummy",
+    "uk": "Жива Мумія",
+    "file": "living-mummy.png"
+  },
+  {
+    "name": "Malekith",
+    "uk": "Малекіт",
+    "file": "malekith.png"
+  },
+  {
+    "name": "Mighty Thor",
+    "uk": "Могутня Тор",
+    "file": "mighty-thor.png"
+  },
+  {
+    "name": "Minn-Erva",
+    "uk": "Мінн-Ерва",
+    "file": "minn-erva.png"
+  },
+  {
+    "name": "Oath",
+    "uk": "Клятва",
+    "file": "oath.png"
+  },
+  {
+    "name": "Odin",
+    "uk": "Одін",
+    "file": "odin.png"
+  },
+  {
+    "name": "Old Man Logan",
+    "uk": "Старий Лоґан",
+    "file": "old-man-logan.png"
+  },
+  {
+    "name": "Omega Red",
+    "uk": "Омега Ред",
+    "file": "omega-red.png"
+  },
+  {
+    "name": "Professor Xavier",
+    "uk": "Професор Ксав’єр",
+    "file": "professor-xavier.png"
+  },
+  {
+    "name": "Quasar",
+    "uk": "Квазар",
+    "file": "quasar.png"
+  },
+  {
+    "name": "Quicksilver (Symbiote)",
+    "uk": "Ртуть (Симбіот)",
+    "file": "quicksilver-symbiote.png"
+  },
+  {
+    "name": "Red Guardian",
+    "uk": "Червоний Вартовий",
+    "file": "red-guardian.png"
+  },
+  {
+    "name": "Riot",
+    "uk": "Райот",
+    "file": "riot.png"
+  },
+  {
+    "name": "Ronan the Accuser",
+    "uk": "Ронан Обвинувач",
+    "file": "ronan-the-accuser.png"
+  },
+  {
+    "name": "Sabretooth (Breaker)",
+    "uk": "Шаблезуб (Брейкер)",
+    "file": "sabretooth-breaker.png"
+  },
+  {
+    "name": "Scorpion",
+    "uk": "Скорпіон",
+    "file": "scorpion.png"
+  },
+  {
+    "name": "Sentry",
+    "uk": "Вартовий",
+    "file": "sentry.png"
+  },
+  {
+    "name": "Sersi",
+    "uk": "Серсі",
+    "file": "sersi.png"
+  },
+  {
+    "name": "She-Hulk",
+    "uk": "Жінка-Галк",
+    "file": "she-hulk.png"
+  },
+  {
+    "name": "Silver Samurai",
+    "uk": "Срібний Самурай",
+    "file": "silver-samurai.png"
+  },
+  {
+    "name": "Silver Surfer (Breaker)",
+    "uk": "Срібний Серфер (Брейкер)",
+    "file": "silver-surfer-breaker.png"
+  },
+  {
+    "name": "Squirrel Girl",
+    "uk": "Дівчина-Білка",
+    "file": "squirrel-girl.png"
+  },
+  {
+    "name": "Steel Serpent",
+    "uk": "Сталевий Змій",
+    "file": "steel-serpent.png"
+  },
+  {
+    "name": "Storm (Mighty)",
+    "uk": "Шторм (Могутня)",
+    "file": "storm-mighty.png"
+  },
+  {
+    "name": "Strange (Heartless)",
+    "uk": "Стрендж (Безсердечний)",
+    "file": "strange-heartless.png"
+  },
+  {
+    "name": "Stryfe",
+    "uk": "Страйф",
+    "file": "stryfe.png"
+  },
+  {
+    "name": "Superior Spider-Man",
+    "uk": "Досконала Людина-Павук",
+    "file": "superior-spider-man.png"
+  },
+  {
+    "name": "Sword Master",
+    "uk": "Майстер Меча",
+    "file": "sword-master.png"
+  },
+  {
+    "name": "Sylvie",
+    "uk": "Сільві",
+    "file": "sylvie.png"
+  },
+  {
+    "name": "Thanos",
+    "uk": "Танос",
+    "file": "thanos.png"
+  },
+  {
+    "name": "Thena",
+    "uk": "Тена",
+    "file": "thena.png"
+  },
+  {
+    "name": "Thor",
+    "uk": "Тор",
+    "file": "thor.png"
+  },
+  {
+    "name": "Toad",
+    "uk": "Жаба",
+    "file": "toad.png"
+  },
+  {
+    "name": "Toxin",
+    "uk": "Токсин",
+    "file": "toxin.png"
+  },
+  {
+    "name": "Ursa Major",
+    "uk": "Велика Ведмедиця",
+    "file": "ursa-major.png"
+  },
+  {
+    "name": "Valkyrie",
+    "uk": "Валькірія",
+    "file": "valkyrie.png"
+  },
+  {
+    "name": "Venom",
+    "uk": "Веном",
+    "file": "venom.png"
+  },
+  {
+    "name": "Vulture",
+    "uk": "Стерв’ятник",
+    "file": "vulture.png"
+  },
+  {
+    "name": "Yelena Belova",
+    "uk": "Єлена Бєлова",
+    "file": "yelena-belova.png"
+  },
+  {
+    "name": "Iron Fist",
+    "uk": "Залізний Кулак",
+    "file": "iron-fist.png"
+  },
+  {
+    "name": "Black Panther (Shuri)",
+    "uk": "Чорна Пантера (Шурі)",
+    "file": "black-panther-shuri.png"
+  },
+  {
+    "name": "Whiplash",
+    "uk": "Батіг",
+    "file": "whiplash.png"
+  },
+  {
+    "name": "Iron Monger",
+    "uk": "Залізний Торговець",
+    "file": "iron-monger.png"
+  },
+  {
+    "name": "Ulysses Klaue",
+    "uk": "Улісс Кло",
+    "file": "ulysses-klaue.png"
+  },
+  {
+    "name": "Yellowjacket",
+    "uk": "Жовтий Шершень",
+    "file": "yellowjacket.png"
+  },
+  {
+    "name": "Crossbones",
+    "uk": "Кроссбоунз",
+    "file": "crossbones.png"
+  },
+  {
+    "name": "Hela",
+    "uk": "Гела",
+    "file": "hela.png"
+  },
+  {
+    "name": "Scarlet Witch (Zombie)",
+    "uk": "Багряна Відьма (Зомбі)",
+    "file": "scarlet-witch-zombie.png"
+  },
+  {
+    "name": "Kestrel (Zombie)",
+    "uk": "Кестрел (Зомбі)",
+    "file": "kestrel-zombie.png"
+  },
+  {
+    "name": "Iron Man (Zombie)",
+    "uk": "Залізна Людина (Зомбі)",
+    "file": "iron-man-zombie.png"
+  },
+  {
+    "name": "Juggernaut (Zombie)",
+    "uk": "Джаггернаут (Зомбі)",
+    "file": "juggernaut-zombie.png"
+  },
+  {
+    "name": "The Thing",
+    "uk": "Істота",
+    "file": "the-thing.png"
+  },
+  {
+    "name": "Mister Fantastic (MCU)",
+    "uk": "Містер Фантастик (MCU)",
+    "file": "mister-fantastic-mcu.png"
+  },
+  {
+    "name": "Peggy Carter",
+    "uk": "Пеґґі Картер",
+    "file": "peggy-carter.png"
+  },
+  {
+    "name": "Patriot",
+    "uk": "Патріот",
+    "file": "patriot.png"
+  },
+  {
+    "name": "Falcon (Joaquin)",
+    "uk": "Сокіл (Хоакін)",
+    "file": "falcon-joaquin.png"
+  },
+  {
+    "name": "War Machine",
+    "uk": "Бойова Машина",
+    "file": "war-machine.png"
+  },
+  {
+    "name": "Captain America (Sam)",
+    "uk": "Капітан Америка (Сем)",
+    "file": "captain-america-sam.png"
+  },
+  {
+    "name": "Ms. Marvel (Classic)",
+    "uk": "Міс Марвел (Класична)",
+    "file": "ms-marvel-classic.png"
+  },
+  {
+    "name": "Wasp",
+    "uk": "Оса",
+    "file": "wasp.png"
+  },
+  {
+    "name": "Kahhori",
+    "uk": "Каггорі",
+    "file": "kahhori.png"
+  },
+  {
+    "name": "Medusa",
+    "uk": "Медуза",
+    "file": "medusa.png"
+  },
+  {
+    "name": "Ironheart",
+    "uk": "Залізне Серце",
+    "file": "ironheart.png"
+  },
+  {
+    "name": "Guardian",
+    "uk": "Вартовий Канади",
+    "file": "guardian.png"
+  },
+  {
+    "name": "Iron Patriot",
+    "uk": "Залізний Патріот",
+    "file": "iron-patriot.png"
+  },
+  {
+    "name": "Blastaar",
+    "uk": "Бластаар",
+    "file": "blastaar.png"
+  },
+  {
+    "name": "Thunderstrike",
+    "uk": "Удар Грому",
+    "file": "thunderstrike.png"
+  },
+  {
+    "name": "Mister Fantastic",
+    "uk": "Містер Фантастик",
+    "file": "mister-fantastic.png"
+  },
+  {
+    "name": "Pandapool",
+    "uk": "Пандапул",
+    "file": "pandapool.png"
+  },
+  {
+    "name": "Deathpool",
+    "uk": "Смертепул",
+    "file": "deathpool.png"
+  },
+  {
+    "name": "Daken",
+    "uk": "Дакен",
+    "file": "daken.png"
+  },
+  {
+    "name": "Captain Carter",
+    "uk": "Капітан Картер",
+    "file": "captain-carter.png"
+  },
+  {
+    "name": "Cosmic Ghost Rider",
+    "uk": "Космічний Примарний Вершник",
+    "file": "cosmic-ghost-rider.png"
+  },
+  {
+    "name": "Starbrand",
+    "uk": "Зоряне Тавро",
+    "file": "starbrand.png"
+  },
+  {
+    "name": "Black Knight",
+    "uk": "Чорний Лицар",
+    "file": "black-knight.png"
+  },
+  {
+    "name": "Doctor Strange",
+    "uk": "Доктор Стрендж",
+    "file": "doctor-strange.png"
+  },
+  {
+    "name": "Shadow King",
+    "uk": "Король Тіней",
+    "file": "shadow-king.png"
+  },
+  {
+    "name": "Moondragon",
+    "uk": "Місячна Дракониця",
+    "file": "moondragon.png"
+  },
+  {
+    "name": "Ancient One",
+    "uk": "Прадавня",
+    "file": "ancient-one.png"
+  },
+  {
+    "name": "Emma Frost (X-Men)",
+    "uk": "Емма Фрост (Люди Ікс)",
+    "file": "emma-frost-x-men.png"
+  },
+  {
+    "name": "Sauron",
+    "uk": "Саурон",
+    "file": "sauron.png"
+  },
+  {
+    "name": "Cyclops (Mighty)",
+    "uk": "Циклоп (Могутній)",
+    "file": "cyclops-mighty.png"
+  },
+  {
+    "name": "Ka-Zar",
+    "uk": "Ка-Зар",
+    "file": "ka-zar.png"
+  },
+  {
+    "name": "X-23",
+    "uk": "Ікс-23",
+    "file": "x-23.png"
+  },
+  {
+    "name": "Rogue",
+    "uk": "Роуґ",
+    "file": "rogue.png"
+  },
+  {
+    "name": "Tigra",
+    "uk": "Тіґра",
+    "file": "tigra.png"
+  },
+  {
+    "name": "Wasp (Janet)",
+    "uk": "Оса (Джанет)",
+    "file": "wasp-janet.png"
+  },
+  {
+    "name": "Mockingbird",
+    "uk": "Пересмішниця",
+    "file": "mockingbird.png"
+  },
+  {
+    "name": "Hawkeye",
+    "uk": "Соколине Око",
+    "file": "hawkeye.png"
+  }
+]
