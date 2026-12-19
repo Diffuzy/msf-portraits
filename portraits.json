@@ -1333,5 +1333,20 @@
     "name": "Yo-Yo",
     "uk": "Йо-Йо",
     "file": "yo-yo.png"
+  },
+  {
+    "name": "Thor (Infinity War)",
+    "uk": "Тор (Війна нескінченності)",
+    "file": "thor-infinity-war.png"
+  },
+  {
+    "name": "Spider-Woman (Julia)",
+    "uk": "Жінка-Павук (Джулія)",
+    "file": "spider-woman-julia.png"
+  },
+  {
+    "name": "Blade (Mighty)",
+    "uk": "Блейд (Могутній)",
+    "file": "blade-mighty.png"
   }
 ]
